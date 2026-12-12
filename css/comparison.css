@@ -1,0 +1,113 @@
+/* Comparison table */
+.table-wrap {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid #33302d;
+  border-radius: var(--radius-md);
+  background: #1a1918;
+  box-shadow: var(--shadow-sm);
+}
+.table-wrap:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
+}
+.compare-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--text-sm);
+}
+.compare-table th,
+.compare-table td {
+  padding: 1rem 1.1rem;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid #33302d;
+  line-height: 1.5;
+}
+.compare-table thead th {
+  background: #211f1d;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #f0eeeb;
+  padding-top: 1.1rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid #403c38;
+  white-space: nowrap;
+}
+.compare-table thead th.spec-col {
+  color: #b8b2ab;
+  font-weight: 600;
+  width: 22%;
+}
+.compare-table tbody th {
+  font-weight: 600;
+  color: #f0eeeb;
+  background: #1a1918;
+}
+.compare-table tbody td {
+  color: #c9c3bc;
+  white-space: nowrap;
+  background: #1a1918;
+}
+.compare-table tbody tr:last-child th,
+.compare-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.compare-table tbody tr:hover th,
+.compare-table tbody tr:hover td {
+  background: #22201e;
+}
+
+/* Popular column */
+.compare-table .col-popular {
+  background: #15251c;
+}
+.compare-table thead th.col-popular {
+  background: #183022;
+  color: #8be3ad;
+}
+.compare-table tbody tr:hover th.col-popular,
+.compare-table tbody tr:hover td.col-popular {
+  background: #193325;
+}
+.th-plan-name {
+  display: block;
+}
+.th-badge {
+  display: inline-block;
+  margin-top: 0.35rem;
+  padding: 0.18rem 0.5rem;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #8be3ad;
+  background: #163022;
+  border: 1px solid #2a5a3e;
+  border-radius: var(--radius-pill);
+  line-height: 1.4;
+}
+
+.table-yes {
+  color: #7dd9a3;
+  font-weight: 600;
+}
+.table-no {
+  color: #9a948d;
+}
+
+.table-scroll-hint {
+  display: none;
+  margin-top: 0.85rem;
+  font-size: 0.8rem;
+  color: #a9a29b;
+  align-items: center;
+  gap: 0.5rem;
+}
+.scroll-hint-icon {
+  color: var(--primary);
+  display: inline-flex;
+}
