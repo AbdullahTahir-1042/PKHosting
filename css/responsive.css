@@ -86,14 +86,17 @@
     align-items: stretch;
     gap: 1rem;
     transform: translateX(100%);
-    transition: transform 180ms ease;
+    transition: transform 180ms ease, visibility 0s linear 180ms;
     visibility: hidden;
+    pointer-events: none;
     z-index: 500;
     overflow-y: auto;
   }
   .site-nav.is-open {
     transform: translateX(0);
     visibility: visible;
+    pointer-events: auto;
+    transition: transform 180ms ease;
   }
   .nav-drawer-head {
     display: flex;
