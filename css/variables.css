@@ -1,0 +1,94 @@
+:root {
+  /* Brand */
+  --green-950: #0b2a1a;
+  --green-900: #0f4724;
+  --green-800: #12572b;
+  --green-700: #126e33;
+  --green-600: #1a8a45;
+  --green-500: #28a85f;
+  --green-100: #163022;
+  --green-50: #13261c;
+
+  /* Ink / neutrals */
+  --ink-950: #0b0a09;
+  --ink-900: #121110;
+  --ink-800: #1a1816;
+  --ink-700: #252321;
+  --ink-600: #34312e;
+  --ink-500: #8a847d;
+  --ink-400: #a8a29b;
+  --ink-300: #6a6560;
+  --ink-200: #3a3633;
+  --ink-100: #2a2725;
+  --ink-50: #1e1c1a;
+  --white: #ffffff;
+
+  /* Semantic */
+  --bg: #0f0e0d;
+  --bg-alt: #151312;
+  --surface: #1a1918;
+  --surface-muted: #211f1d;
+  --text: #f3f1ee;
+  --text-muted: #c9c3bc;
+  --text-soft: #a9a29b;
+  --line: #2e2b28;
+  --line-strong: #403c38;
+  --primary: #49c585;
+  --primary-button: #177a3f;
+  --primary-button-hover: #1d8f4a;
+  --primary-hover: #1d8f4a;
+  --primary-dark: #7dd9a3;
+  --primary-tint: #142a1d;
+  --primary-tint-2: #193523;
+  --focus: #6fda9a;
+  --danger: #f06a5f;
+
+  /* Typography */
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  --font-display: "Avenir Next", "Segoe UI", "Trebuchet MS", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.35rem;
+  --text-5xl: 3.25rem;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.6;
+
+  /* Spacing */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.25rem;
+  --sp-6: 1.5rem;
+  --sp-7: 2rem;
+  --sp-8: 2.5rem;
+  --sp-9: 3rem;
+  --sp-10: 4rem;
+  --sp-11: 5rem;
+  --sp-12: 6rem;
+
+  /* Layout */
+  --container: 1200px;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(28, 24, 21, 0.04);
+  --shadow-sm: 0 1px 3px rgba(28, 24, 21, 0.06), 0 4px 12px rgba(28, 24, 21, 0.03);
+  --shadow: 0 8px 24px rgba(28, 24, 21, 0.08), 0 2px 6px rgba(28, 24, 21, 0.04);
+  --shadow-lg: 0 16px 40px rgba(28, 24, 21, 0.1), 0 4px 10px rgba(28, 24, 21, 0.04);
+
+  --transition: 180ms ease;
+}
